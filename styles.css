@@ -32,8 +32,9 @@ h1,h2,h3,h4{color:var(--navy);line-height:1.2}
 }
 
 /* ---- top bar ---- */
-.topbar{background:var(--blue);color:#fff;text-align:center;font-size:14px;
-  font-weight:600;letter-spacing:.06em;padding:9px 12px}
+.topbar{background:var(--blue);color:#fff;text-align:center;
+  font-size:clamp(10px,2.8vw,14px);font-weight:600;letter-spacing:.04em;padding:9px 12px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* ---- hero ---- */
 .hero{text-align:center;padding:46px 0 40px}
