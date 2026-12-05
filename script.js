@@ -100,10 +100,23 @@
     });
   }
 
+  /* -------- Infinite marquee: duplicate items for a seamless loop -------- */
+  function infiniteMarquee(trackId) {
+    var track = document.getElementById(trackId);
+    if (!track) return;
+    var originals = Array.prototype.slice.call(track.children);
+    originals.forEach(function (node) {
+      var clone = node.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      track.appendChild(clone);
+    });
+  }
+
   /* -------- Init -------- */
   document.addEventListener("DOMContentLoaded", function () {
     makeCarousel("bonusTrack", "bonusDots", { perView: 3 });
     makeCarousel("testiTrack", "testiDots", { perView: 3 });
+    infiniteMarquee("fichaTrack");
     singleOpenFaq();
   });
 })();
