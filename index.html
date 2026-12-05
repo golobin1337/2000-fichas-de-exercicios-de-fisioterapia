@@ -36,18 +36,23 @@
       <div class="block-blue">
         <h2>O que você vai receber</h2>
         <p class="sub">Acesse uma biblioteca de fichas ilustradas para diferentes lesões, regiões corporais e necessidades de reabilitação.</p>
-        <div class="ficha-marquee">
-          <div class="ficha-track" id="fichaTrack">
-            <div class="limg"><img src="assets/ficha_01_ombro_mobilidade_pt_br_hd_1.webp" alt="Prévia da ficha de exercícios 01 — Ombro, mobilidade" loading="lazy"></div>
-            <div class="limg"><img src="assets/ficha_02_manguito_rotador_pt_br_hd_1.webp" alt="Prévia da ficha de exercícios 02 — Manguito rotador" loading="lazy"></div>
-            <div class="limg"><img src="assets/ficha_03_lca_quadriceps_pt_br_hd_1.webp" alt="Prévia da ficha de exercícios 03 — LCA, quadríceps" loading="lazy"></div>
-            <div class="limg"><img src="assets/ficha_04_menisco_pt_br_hd_1.webp" alt="Prévia da ficha de exercícios 04 — Menisco" loading="lazy"></div>
-            <div class="limg"><img src="assets/ficha_05_lombar_desconforto_sentado_pt_br_hd_1.webp" alt="Prévia da ficha de exercícios 05 — Lombar, desconforto ao sentar" loading="lazy"></div>
-            <div class="limg"><img src="assets/ficha_06_lombar_levantamento_de_cargas_pt_br_hd_1.webp" alt="Prévia da ficha de exercícios 06 — Lombar, levantamento de cargas" loading="lazy"></div>
-            <div class="limg"><img src="assets/ficha_07_lombar_mobilidade_do_quadril_pt_br_hd_1.webp" alt="Prévia da ficha de exercícios 07 — Lombar, mobilidade do quadril" loading="lazy"></div>
-            <div class="limg"><img src="assets/ficha_08_1.webp" alt="Prévia da ficha de exercícios 08" loading="lazy"></div>
+        <p class="fc-hint-top">Arraste para ver as fichas por dentro</p>
+        <div class="fc" id="fichaCarousel">
+          <button class="fc-arrow fc-prev" aria-label="Anterior">‹</button>
+          <div class="fc-track" id="fichaTrack">
+            <figure class="fc-slide"><img src="assets/ficha_01_ombro_mobilidade_pt_br_hd_1.webp" alt="Ficha 01 — Ombro, mobilidade" loading="lazy"><figcaption>Ombro — mobilidade suave</figcaption></figure>
+            <figure class="fc-slide"><img src="assets/ficha_02_manguito_rotador_pt_br_hd_1.webp" alt="Ficha 02 — Manguito rotador" loading="lazy"><figcaption>Manguito rotador — fortalecimento</figcaption></figure>
+            <figure class="fc-slide"><img src="assets/ficha_03_lca_quadriceps_pt_br_hd_1.webp" alt="Ficha 03 — LCA, quadríceps" loading="lazy"><figcaption>LCA — quadríceps</figcaption></figure>
+            <figure class="fc-slide"><img src="assets/ficha_04_menisco_pt_br_hd_1.webp" alt="Ficha 04 — Menisco" loading="lazy"><figcaption>Menisco — reabilitação</figcaption></figure>
+            <figure class="fc-slide"><img src="assets/ficha_05_lombar_desconforto_sentado_pt_br_hd_1.webp" alt="Ficha 05 — Lombar, desconforto ao sentar" loading="lazy"><figcaption>Lombar — desconforto ao sentar</figcaption></figure>
+            <figure class="fc-slide"><img src="assets/ficha_06_lombar_levantamento_de_cargas_pt_br_hd_1.webp" alt="Ficha 06 — Lombar, levantamento de cargas" loading="lazy"><figcaption>Lombar — levantamento de cargas</figcaption></figure>
+            <figure class="fc-slide"><img src="assets/ficha_07_lombar_mobilidade_do_quadril_pt_br_hd_1.webp" alt="Ficha 07 — Lombar, mobilidade do quadril" loading="lazy"><figcaption>Lombar — mobilidade do quadril</figcaption></figure>
+            <figure class="fc-slide"><img src="assets/ficha_08_1.webp" alt="Ficha 08" loading="lazy"><figcaption>Ficha de exercícios 08</figcaption></figure>
           </div>
+          <button class="fc-arrow fc-next" aria-label="Próximo">›</button>
         </div>
+        <div class="fc-dots" id="fichaDots"></div>
+        <p class="fc-hint">← Arraste para ver mais →</p>
         <ul class="checklist">
           <li><span class="ck">✓</span> Mais de 2.000 fichas de exercícios de fisioterapia</li>
           <li><span class="ck">✓</span> Organizadas por lesão e região corporal</li>
@@ -245,9 +250,8 @@
           <div class="pimg"><img src="assets/pacotecompleto.webp" alt="Pacote Completo — biblioteca de fichas e os cinco bônus" loading="lazy"></div>
           <div class="pname">Pacote Completo</div>
           <div class="pprice">R$ 19,90<small>Pagamento único</small></div>
-          <div class="hilite">Leve os 5 bônus exclusivos por apenas R$ 9,90 a mais.</div>
+          <div class="hilite">Leve os 5 bônus exclusivos por <br>apenas R$ 9,90 a mais.</div>
           <ul class="pfeat">
-            <li><span class="ck">✓</span> Tudo do Pacote Básico</li>
             <li><span class="ck">✓</span> Mais de 2.000 fichas de exercícios de fisioterapia</li>
             <li><span class="ck">✓</span> Materiais ilustrados em PDF para imprimir</li>
             <li><span class="ck">✓</span> Acesso digital imediato</li>
