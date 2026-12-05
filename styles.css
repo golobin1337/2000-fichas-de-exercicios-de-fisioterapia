@@ -126,7 +126,7 @@ section{padding:10px 0}
 .bonus-grid{display:flex;flex-direction:column;gap:20px;max-width:720px;margin:0 auto}
 .bcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
   padding:18px;box-shadow:var(--shadow-sm);display:flex;flex-direction:row;gap:20px;align-items:center}
-.bcard .bimg{flex:0 0 190px;width:190px;border-radius:12px;overflow:hidden;background:#eef3ff}
+.bcard .bimg{flex:0 0 40%;max-width:200px;border-radius:12px;overflow:hidden;background:#eef3ff}
 .bcard .bimg img{width:100%;height:auto;display:block}
 .bcard .binfo{flex:1;min-width:0;display:flex;flex-direction:column}
 .bnum{align-self:flex-start;background:var(--blue);color:#fff;font-size:11px;font-weight:800;
@@ -138,8 +138,10 @@ section{padding:10px 0}
 .bcard .value{margin-top:16px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;letter-spacing:.02em}
 .bcard .value s{color:var(--red)}
 @media(max-width:600px){
-  .bcard{flex-direction:column;align-items:stretch;gap:14px}
-  .bcard .bimg{flex-basis:auto;width:100%}
+  .bcard{gap:14px;padding:14px}
+  .bcard .bimg{flex:0 0 38%;max-width:140px}
+  .bcard h4{font-size:14.5px;margin-bottom:10px}
+  .bcard li{font-size:12.5px}
 }
 .free-badge{background:#e4f7ec;color:#1a8a5b;border-radius:20px;padding:4px 12px;font-size:13px;
   font-weight:800;letter-spacing:.03em;white-space:nowrap}
