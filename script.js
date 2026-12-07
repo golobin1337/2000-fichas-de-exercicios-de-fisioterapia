@@ -184,11 +184,54 @@
     update();
   }
 
+  /* -------- Lightbox: ampliar imagem ao clicar (ignora arraste) -------- */
+  function lightbox(trackId) {
+    var track = document.getElementById(trackId);
+    var box = document.getElementById("lightbox");
+    var img = document.getElementById("lbImg");
+    var close = document.getElementById("lbClose");
+    if (!track || !box || !img) return;
+
+    var imgs = Array.prototype.slice.call(track.querySelectorAll("img"));
+    var downX = 0, downY = 0, dragged = false;
+
+    imgs.forEach(function (el) {
+      el.addEventListener("pointerdown", function (e) {
+        downX = e.clientX; downY = e.clientY; dragged = false;
+      });
+      el.addEventListener("pointermove", function (e) {
+        if (Math.abs(e.clientX - downX) > 6 || Math.abs(e.clientY - downY) > 6) dragged = true;
+      });
+      el.addEventListener("click", function () {
+        if (dragged) return; // foi arraste, não abre
+        img.src = el.getAttribute("src");
+        img.alt = el.getAttribute("alt") || "";
+        box.hidden = false;
+        document.body.style.overflow = "hidden";
+      });
+    });
+
+    function hide() {
+      box.hidden = true;
+      img.src = "";
+      document.body.style.overflow = "";
+    }
+    if (close) close.addEventListener("click", hide);
+    box.addEventListener("click", function (e) {
+      if (e.target !== close && e.target !== img) hide(); // clicou fora da imagem
+    });
+    img.addEventListener("click", hide); // clicar na própria imagem também fecha
+    document.addEventListener("keydown", function (e) {
+      if (!box.hidden && (e.key === "Escape" || e.key === "Esc")) hide();
+    });
+  }
+
   /* -------- Init -------- */
   document.addEventListener("DOMContentLoaded", function () {
     makeCarousel("bonusTrack", "bonusDots", { perView: 3 });
     snapCarousel("fichaCarousel", "fichaTrack", "fichaDots");
     snapCarousel("testiCarousel", "testiTrack", "testiDots");
+    lightbox("fichaTrack");
     singleOpenFaq();
   });
 })();

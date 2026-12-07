@@ -36,7 +36,7 @@
       <div class="block-blue">
         <h2>O que você vai receber</h2>
         <p class="sub">Acesse uma biblioteca de fichas ilustradas para diferentes lesões, regiões corporais e necessidades de reabilitação.</p>
-        <p class="fc-hint-top">Arraste para ver as fichas por dentro</p>
+        <p class="fc-hint-top">Toque na ficha para ampliar e ver o material por dentro </p>
         <div class="fc" id="fichaCarousel">
           <button class="fc-arrow fc-prev" aria-label="Anterior">‹</button>
           <div class="fc-track" id="fichaTrack">
@@ -379,6 +379,13 @@
       <p>© 2026 Biblioteca de Exercícios de Fisioterapia. Todos os direitos reservados.</p>
     </div>
   </footer>
+
+  <!-- LIGHTBOX (ampliar ficha) -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+    <img class="lb-img" id="lbImg" src="" alt="">
+    <p class="lb-hint">Toque fora da imagem ou pressione Esc para fechar</p>
+  </div>
 
   <script src="script.js"></script>
 </body>

@@ -93,6 +93,20 @@ h1,h2,h3,h4{color:var(--navy);line-height:1.2}
   border:none;padding:0;cursor:pointer;transition:.15s}
 .fc-dots .d.on{background:#fff;width:22px;border-radius:5px}
 .fc-hint{text-align:center;color:#d7e3ff;font-size:13px;margin-top:14px;letter-spacing:.02em}
+.fc-slide img{cursor:zoom-in}
+/* ---- lightbox ---- */
+.lightbox{position:fixed;inset:0;z-index:1000;background:rgba(14,22,40,.88);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:24px;gap:14px;animation:lb-fade .18s ease}
+.lightbox[hidden]{display:none}
+.lb-img{max-width:min(92vw,620px);max-height:82vh;width:auto;height:auto;
+  border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5);cursor:zoom-out}
+.lb-close{position:absolute;top:16px;right:18px;width:46px;height:46px;border-radius:50%;
+  border:none;background:#fff;color:var(--navy);font-size:28px;line-height:1;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.lb-close:hover{background:#f1f4fb}
+.lb-hint{color:#d7e3ff;font-size:13px;text-align:center}
+@keyframes lb-fade{from{opacity:0}to{opacity:1}}
 /* dots escuros (fundo claro, ex.: depoimentos) */
 .fc-dots-dark .d{background:#c3cde3}
 .fc-dots-dark .d.on{background:var(--blue)}
