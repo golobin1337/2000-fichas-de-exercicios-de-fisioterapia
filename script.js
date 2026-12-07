@@ -204,7 +204,14 @@
       });
       el.addEventListener("click", function () {
         if (dragged) return; // foi arraste, não abre
-        img.src = el.getAttribute("src");
+        var thumb = el.getAttribute("src");
+        // usa a versão em alta resolução da pasta hd/ (mesmo nome do arquivo)
+        var hd = thumb.replace(/assets\/(?!hd\/)/, "assets/hd/");
+        var full = new Image();
+        full.onload = function () { img.src = hd; };
+        full.onerror = function () { img.src = thumb; }; // fallback se não houver HD
+        full.src = hd;
+        img.src = thumb;                 // mostra algo na hora, troca pelo HD ao carregar
         img.alt = el.getAttribute("alt") || "";
         box.hidden = false;
         document.body.style.overflow = "hidden";
