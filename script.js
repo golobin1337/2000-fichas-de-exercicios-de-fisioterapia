@@ -187,8 +187,8 @@
   /* -------- Init -------- */
   document.addEventListener("DOMContentLoaded", function () {
     makeCarousel("bonusTrack", "bonusDots", { perView: 3 });
-    makeCarousel("testiTrack", "testiDots", { perView: 3 });
     snapCarousel("fichaCarousel", "fichaTrack", "fichaDots");
+    snapCarousel("testiCarousel", "testiTrack", "testiDots");
     singleOpenFaq();
   });
 })();
