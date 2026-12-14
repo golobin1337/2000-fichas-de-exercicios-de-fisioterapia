@@ -48,14 +48,14 @@ h1,h2,h3,h4{color:var(--navy);line-height:1.2}
 .hero-mock .ph{height:290px}
 .hero-mock .himg img{width:100%;height:auto;display:block}
 .trust-line{margin-top:20px;font-size:14px;font-weight:700;color:var(--navy)}
-.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;
+.btn{display:inline-block;background:#1fa84f;color:#fff;text-decoration:none;
   font-weight:700;font-size:16px;letter-spacing:.03em;padding:15px 40px;border-radius:30px;
-  box-shadow:0 10px 22px rgba(28,78,143,.35);transition:.15s;border:none;cursor:pointer;
+  box-shadow:0 10px 22px rgba(31,168,79,.35);transition:.15s;border:none;cursor:pointer;
   animation:btn-pulse 2s ease-in-out infinite}
-.btn:hover{background:var(--blue-dark);transform:translateY(-1px);animation-play-state:paused}
+.btn:hover{background:#188641;transform:translateY(-1px);animation-play-state:paused}
 @keyframes btn-pulse{
-  0%,100%{transform:scale(1);box-shadow:0 10px 22px rgba(28,78,143,.35)}
-  50%{transform:scale(1.035);box-shadow:0 14px 30px rgba(28,78,143,.5)}
+  0%,100%{transform:scale(1);box-shadow:0 10px 22px rgba(31,168,79,.35)}
+  50%{transform:scale(1.035);box-shadow:0 14px 30px rgba(31,168,79,.5)}
 }
 @media(prefers-reduced-motion:reduce){
   .btn{animation:none}
