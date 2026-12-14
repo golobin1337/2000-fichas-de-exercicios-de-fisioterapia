@@ -215,7 +215,7 @@ section{padding:10px 0}
 .pcard .pimg{margin-bottom:18px;border-radius:12px;overflow:hidden}
 .pcard .pimg img{width:100%;height:auto;display:block}
 .pname{font-size:15px;font-weight:800;letter-spacing:.06em;text-align:center}
-.pprice{font-size:32px;font-weight:800;color:var(--navy);text-align:center;margin-top:4px}
+.pprice{font-size:32px;font-weight:800;color:#1fa84f;text-align:center;margin-top:4px}
 .pprice small{font-size:13px;font-weight:700;color:var(--muted);display:block;letter-spacing:.06em;margin-top:2px}
 .pfeat{list-style:none;margin:18px 0;display:flex;flex-direction:column;gap:9px}
 .pfeat li{font-size:14px;display:flex;gap:9px;align-items:flex-start;color:var(--text)}
@@ -275,6 +275,6 @@ section{padding:10px 0}
 @media(max-width:480px){
   .features{grid-template-columns:1fr}
   .hero h1{font-size:25px}
-  .block-blue{padding:30px 20px}
+  .block-blue{padding:20px 0 30px}
   .btn{padding:14px 28px}
 }
