@@ -237,10 +237,10 @@
   function todayInTopbar() {
     var el = document.getElementById("topbarDate");
     if (!el) return;
-    var meses = ["JANEIRO", "FEVEREIRO", "MARÇO", "ABRIL", "MAIO", "JUNHO",
-      "JULHO", "AGOSTO", "SETEMBRO", "OUTUBRO", "NOVEMBRO", "DEZEMBRO"];
     var d = new Date();
-    el.textContent = d.getDate() + " DE " + meses[d.getMonth()] + " DE " + d.getFullYear();
+    var dia = ("0" + d.getDate()).slice(-2);
+    var mes = ("0" + (d.getMonth() + 1)).slice(-2);
+    el.textContent = dia + "/" + mes + "/" + d.getFullYear();
   }
 
   /* -------- Init -------- */
