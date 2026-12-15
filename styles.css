@@ -168,8 +168,9 @@ section{padding:10px 0}
 .features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
 .fcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
   padding:22px 18px;box-shadow:var(--shadow-sm)}
-.fcard .ico{width:40px;height:40px;border-radius:10px;background:var(--bg-soft);
+.fcard .ico{width:48px;height:48px;border-radius:12px;background:var(--bg-soft);
   display:flex;align-items:center;justify-content:center;color:var(--blue);margin-bottom:14px}
+.fcard .ico svg{width:26px;height:26px}
 .fcard h4{font-size:14.5px;font-weight:800;letter-spacing:.03em;margin-bottom:8px}
 .fcard p{font-size:14px;color:var(--muted)}
 .center-cta{text-align:center;margin-top:34px}
