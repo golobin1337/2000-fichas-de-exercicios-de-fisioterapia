@@ -245,12 +245,12 @@
 
   /* -------- Popup de upsell (ao clicar no Básico) -------- */
   function upsellPopup() {
-    var btn = document.getElementById("btnBasico");
+    var btns = document.querySelectorAll(".js-basico");
     var modal = document.getElementById("upsell");
-    if (!btn || !modal) return;
+    if (!btns.length || !modal) return;
     var closeBtn = document.getElementById("upsellClose");
     var declineBtn = document.getElementById("upsellDecline");
-    var basicHref = btn.getAttribute("href");
+    var basicHref = btns[0].getAttribute("href");
     var proceeding = false;
 
     function open() {
@@ -267,12 +267,15 @@
       window.location.href = basicHref;
     }
 
-    // Intercepta o clique no botão do Básico e mostra a oferta.
-    btn.addEventListener("click", function (e) {
-      if (proceeding) return; // deixa seguir quando a pessoa recusa
-      e.preventDefault();
-      open();
-    });
+    // Intercepta o clique nos botões do Básico e mostra a oferta.
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener("click", function (e) {
+        if (proceeding) return; // deixa seguir quando a pessoa recusa
+        e.preventDefault();
+        basicHref = this.getAttribute("href");
+        open();
+      });
+    }
 
     if (declineBtn) declineBtn.addEventListener("click", goBasic);
     if (closeBtn) closeBtn.addEventListener("click", close);
