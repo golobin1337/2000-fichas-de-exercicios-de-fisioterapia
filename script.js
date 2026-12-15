@@ -243,6 +243,48 @@
     el.textContent = dia + "/" + mes + "/" + d.getFullYear();
   }
 
+  /* -------- Popup de upsell (ao clicar no Básico) -------- */
+  function upsellPopup() {
+    var btn = document.getElementById("btnBasico");
+    var modal = document.getElementById("upsell");
+    if (!btn || !modal) return;
+    var closeBtn = document.getElementById("upsellClose");
+    var declineBtn = document.getElementById("upsellDecline");
+    var basicHref = btn.getAttribute("href");
+    var proceeding = false;
+
+    function open() {
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+    }
+    function close() {
+      modal.hidden = true;
+      document.body.style.overflow = "";
+    }
+    function goBasic() {
+      proceeding = true;
+      close();
+      window.location.href = basicHref;
+    }
+
+    // Intercepta o clique no botão do Básico e mostra a oferta.
+    btn.addEventListener("click", function (e) {
+      if (proceeding) return; // deixa seguir quando a pessoa recusa
+      e.preventDefault();
+      open();
+    });
+
+    if (declineBtn) declineBtn.addEventListener("click", goBasic);
+    if (closeBtn) closeBtn.addEventListener("click", close);
+    // Clicar fora da caixa fecha (sem ir para o checkout).
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) close();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !modal.hidden) close();
+    });
+  }
+
   /* -------- Init -------- */
   document.addEventListener("DOMContentLoaded", function () {
     makeCarousel("bonusTrack", "bonusDots", { perView: 3 });
@@ -251,5 +293,6 @@
     lightbox("fichaTrack");
     todayInTopbar();
     singleOpenFaq();
+    upsellPopup();
   });
 })();
