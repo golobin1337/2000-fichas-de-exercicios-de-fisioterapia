@@ -34,7 +34,7 @@ h1,h2,h3,h4{color:var(--navy);line-height:1.2}
 }
 
 /* ---- top bar ---- */
-.topbar{background:#e6eded;color:var(--navy);text-align:center;border-top:4px solid var(--navy);border-bottom:1px solid var(--line);
+.topbar{background:#e6eded;color:var(--navy);text-align:center;border-bottom:1px solid var(--line);
   font-size:clamp(12px,3.2vw,16px);font-weight:700;letter-spacing:.04em;padding:11px 12px;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .topbar #topbarDate{color:var(--blue);font-weight:800}
